@@ -17,14 +17,6 @@ This specification follows [`nbinomial_SL.R`](https://github.com/geoepi/Sri-Lank
 | $\theta_{it}$ | Model-based counterpart of `OB / expected_cases` | Relative risk on the livestock-based observed-to-expected scale |
 | $\kappa$ | Negative-binomial size | Dispersion parameter, with $\kappa>0$. The manuscript also writes this as $k$. |
 
-$$
-\bar r=\frac{\sum_{(j,s)\in\mathcal D}Y_{js}}{\sum_{(j,s)\in\mathcal D}L_{js}},
-\qquad
-E_{it}=L_{it}\bar r,
-$$
-
-where $\mathcal D$ is the set of input rows. The spatial-only fits also use these rows and exposures. The district effect is shared across a district's rows in those fits.
-
 For the Poisson and negative-binomial models, the observed-to-expected ratio is $Y_{it}/E_{it}$ and its model-based counterpart is $\theta_{it}$. The conditional count mean is $E_{it}\theta_{it}$. If $\eta_{it}$ is the sum of fitted fixed and random effects, then
 
 $$
