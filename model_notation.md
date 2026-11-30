@@ -85,7 +85,7 @@ The additional nonspatial Poisson fit `testGLM` uses the same $E_{it}$, the `far
 
 $$
 \log\theta_{it}
-=\log(\texttt{farms\_cattle}_{it})+\alpha+\sum_{j=1}^{5}\beta_jx_{ij}.
+=\log(\texttt{farms_cattle}_{it})+\alpha+\sum_{j=1}^{5}\beta_jx_{ij}.
 $$
 
 ## Space–time negative-binomial models
