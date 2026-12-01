@@ -189,31 +189,10 @@ coord_std <- as_tibble(res.famd$ind$coord, rownames = "row_id") %>%
 # extract all axes from FAMD #not working
 dim_scores <- get_famd_dim(coord_std,K = 5)
 
-## choose some variables to model directly # 
-##From here onward
-#____________________________________________________________#
-# base_cov <- tibble(
-#   row_id = seq_len(nrow(X_complete)),
-#   Q3 = X_complete$Q3, # location names
-#   Q36_epiunit     = X_complete$Q36 %||% factor(NA),
-#   Q4_managemnet = X_complete[["Q4...2"]] %||% factor(NA),
-#   Q18_risk  = X_complete$Q18 %||% factor(NA),
-#   Q6_endemic   = X_complete$Q32 %||% factor(NA)
-# )
-
 base_cov <- tibble(
     row_id =data1$ID,
     District=data1$District,
    )
-
-# Qualtrics lookup key (may not be needed)
-# get_q41 <- function(df_num){
-#   if ("Q41_3" %in% names(df_num)) return(df_num$Q41_3)
-#   q41_cols <- names(df_num)[grepl("^Q41_[2-6]$", names(df_num))]
-#   if (length(q41_cols) > 0) rowMeans(df_num[q41_cols], na.rm = TRUE) else rep(NA_real_, nrow(df_num))
-# }
-# Q41_num <- get_q41(df2 %>% select(where(is.numeric)))
-# num_block <- tibble(row_id = seq_len(nrow(df2)), Q41_key = Q41_num) 
 
 # HCPC clusters for reference
 clust_df <- res.hcpc$data.clust %>%
