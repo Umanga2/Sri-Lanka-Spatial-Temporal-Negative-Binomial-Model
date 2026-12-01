@@ -72,10 +72,10 @@ $$
 
 See the [R-INLA zero-inflated likelihood documentation](https://inla.r-inla-download.org/r-inla.org/doc/likelihood/zeroinflated.pdf).
 
-The additional nonspatial Poisson fit `testGLM` uses the same $E_{it}$, the `farms_cattle` offset, and all five FAMD covariates:
+The additional nonspatial Poisson fit `testGLM` uses the same $E_{it}$, the `Farm.N` offset, and all five FAMD covariates:
 
 $$
-=\log(\texttt{farms cattle}_{it})+\alpha+\sum_{j=1}^{5}\beta_j\,\mathrm{Dim}_{j,i}
+=\log(\texttt{Farm.N}_{it})+\alpha+\sum_{j=1}^{5}\beta_j\,\mathrm{Dim}_{j,i}
 $$
 
 ## Space–time negative-binomial models
