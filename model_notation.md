@@ -91,10 +91,10 @@ The manuscript's $\gamma_t$ denotes the structured year effect and $\omega_t$ th
 
 | Table 1 | R fit | Farm offset | $\gamma_t$ | Space–time interaction $\delta_{it}$ |
 | --- | --- | --- | --- | --- |
-| Type I (Eq. 1) | `RR_type1` | `log(farms_cattle)` | RW1 | IID over input rows via `id_id_year = 1:n()`, giving one term per district–year if the rows are unique by district and year |
+| Type I (Eq. 1) | `RR_type1` | `log(Farm.N)` | RW1 | IID over input rows via `id_id_year = 1:n()`, giving one term per district–year if the rows are unique by district and year |
 | Type II (Eq. 2) | `RR_type2` | `log(Farm.N)` | RW1 | Independent RW1 trajectories by district via IID `id` grouped by `id_year2` with RW1 group structure |
 | Type III (Eq. 3) | `RR_type3` | `log(Farm.N)` | RW1 | Independent Besag spatial fields by year via IID `id_year2` grouped by `ID` with Besag group structure |
-| Type IV (Eq. 4) | `RR_type4` | `log(farms_cattle)` | RW2 | Besag spatial structure combined with RW1 year structure via Besag `ID.x` grouped by `id_year3` |
+| Type IV (Eq. 4) | `RR_type4` | `log(Farm.N)` | RW2 | Besag spatial structure combined with RW1 year structure via Besag `ID.x` grouped by `id_year3` |
 
 The interaction precision structures, up to their precision and scaling factors, are
 
