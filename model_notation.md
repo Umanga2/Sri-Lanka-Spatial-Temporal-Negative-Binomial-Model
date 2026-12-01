@@ -11,7 +11,7 @@ This specification follows [`nbinomial_SL.R`](https://github.com/geoepi/Sri-Lank
 | $Y_{it}$ | `OB` | Reported outbreak count for district $i$ and year $t$ |
 | $L_{it}$ | `TotalL` | Livestock population on the input row |
 | $E_{it}$ | `expected_cases`, passed as `E` | Expected outbreaks at the pooled livestock-based rate |
-| $F_{it}$ | `Farm.N` or `farms_cattle` | Farm count used in the additional log offset, as specified for each fit below |
+| $F_{it}$ | `Farm.N` | Farm count used in the additional log offset, as specified for each fit below |
 | $\mathrm{Dim}_{j,i}$ | `Dim_1` through `Dim_5` | FAMD score for dimension $j$ in district $i$, carried across years |
 | $\alpha$ | `intercept` or formula term `1` | Overall intercept |
 | $\theta_{it}$ | Model-based counterpart of `OB / expected_cases` | Relative risk on the livestock-based observed-to-expected scale |
